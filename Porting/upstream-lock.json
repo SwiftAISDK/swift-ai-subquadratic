@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "name": "@ai-sdk/subquadratic",
+      "reviewedVersion": "3.0.2",
+      "ledgerKind": "provider",
+      "evidence": "Packages/swift-ai-subquadratic/Porting/upstream-tests.json",
+      "reviewStatus": "reviewed",
+      "archiveIntegrity": "sha512-IsAbylVj1tXPxwIEHOXxG7mMH7KTiCRFr/RVLHZYMgDuDAb11Oaadh5vjtYhxa2AfEZh/3qA7PNvWxPSm8JG2w==",
+      "sourceRef": "npm:@ai-sdk/subquadratic@3.0.2",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "testRefRelationship": "matching-release",
+      "contractFamilies": [
+        "DecisionModelV4",
+        "LanguageModelV4",
+        "ProviderV4"
+      ],
+      "contractReview": "Reviewed the published Subquadratic chat and decision contracts, capability descriptions and exact-release scenarios."
+    }
+  ]
+}

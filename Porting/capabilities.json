@@ -1,0 +1,26 @@
+[
+  {
+    "order": 64,
+    "providerID": "subquadratic",
+    "displayName": "Subquadratic",
+    "upstreamPackage": "@ai-sdk/subquadratic",
+    "factoryNames": [
+      "AIProviders.subquadratic",
+      "createSubquadratic",
+      "subquadratic"
+    ],
+    "capabilities": [
+      "language",
+      "decision"
+    ],
+    "files": false,
+    "skills": false,
+    "credentials": [
+      {
+        "env": "SUBQUADRATIC_API_KEY",
+        "description": "SubQ API key, sent as a bearer token unless supplied through settings."
+      }
+    ],
+    "notes": "SubQ Savant chat and structured output, plus native SubQ Snap Decision V4 for choice, score and boolean questions with text, JSON and JPEG, PNG or WebP evidence."
+  }
+]

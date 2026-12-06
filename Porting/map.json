@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "package": "swift-ai-subquadratic",
+  "status": "reviewed",
+  "upstream": [
+    {
+      "name": "@ai-sdk/subquadratic",
+      "implementation": [
+        "packages/subquadratic/src"
+      ],
+      "tests": [
+        "packages/subquadratic/src/lazy-schemas.test.ts",
+        "packages/subquadratic/src/subquadratic-chat-language-model.test.ts",
+        "packages/subquadratic/src/subquadratic-decision-model.test.ts",
+        "packages/subquadratic/src/subquadratic-provider.test.ts"
+      ]
+    }
+  ],
+  "swift": {
+    "sources": [
+      "Sources/SwiftAISubquadratic/SubquadraticChatModel.swift",
+      "Sources/SwiftAISubquadratic/SubquadraticDecisionModel.swift",
+      "Sources/SwiftAISubquadratic/SubquadraticModelCapabilities.swift",
+      "Sources/SwiftAISubquadratic/SubquadraticProvider.swift"
+    ],
+    "tests": [
+      "Tests/SwiftAISubquadraticTests/SubquadraticChatUpstreamTests.swift",
+      "Tests/SwiftAISubquadraticTests/SubquadraticDecisionUpstreamTests.swift",
+      "Tests/SwiftAISubquadraticTests/SubquadraticProviderUpstreamTests.swift",
+      "Tests/SwiftAISubquadraticTests/SubquadraticTestSupport.swift"
+    ],
+    "resources": [
+      "Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-encrypted-reasoning-stream.txt",
+      "Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-encrypted-reasoning.json",
+      "Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-stream.txt",
+      "Tests/SwiftAISubquadraticTests/Fixtures/chat-completion.json",
+      "Tests/SwiftAISubquadraticTests/Fixtures/decisions-image.json",
+      "Tests/SwiftAISubquadraticTests/Fixtures/decisions.json"
+    ]
+  },
+  "differences": [
+    {
+      "kind": "native-adaptation",
+      "reason": "Native AITransport and an async Swift credential supplier replace JavaScript fetch and Resolvable credentials."
+    },
+    {
+      "kind": "native-adaptation",
+      "reason": "Swift does not implement Vercel Workflow symbol serialization or Zod import behavior."
+    }
+  ],
+  "reviewNote": "Initial Subquadratic 3.0.2 Chat and Decision V4 port. See Porting/upstream-tests.json for exact tests, fixtures and platform exclusions.",
+  "canonicalOnlyReferences": [],
+  "canonicalDirectory": "Packages/swift-ai-subquadratic"
+}

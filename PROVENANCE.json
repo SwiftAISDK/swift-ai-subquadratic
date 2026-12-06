@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "package": "swift-ai-subquadratic",
+  "version": "1.0.0",
+  "releaseID": "weekly-upstream-20261206",
+  "source": {
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "workingTree": false,
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+  },
+  "dependencies": [
+    {
+      "package": "swift-ai-core",
+      "from": "1.9.0"
+    },
+    {
+      "package": "swift-ai-openai-compatible",
+      "from": "1.4.0"
+    }
+  ],
+  "changes": [
+    {
+      "id": "weekly-upstream-20261206",
+      "notes": "Port initial Chat Completions and native System One Decision V4 with release fixtures, factory and catalog entries. Upstream evidence reviewed against @ai-sdk/subquadratic 3.0.2.",
+      "compatibility": "Initial standalone public package with native provider, typed Decision V4 and model capability lookup."
+    }
+  ],
+  "canonicalDirectory": "Packages/swift-ai-subquadratic",
+  "upstream": [
+    {
+      "name": "@ai-sdk/subquadratic",
+      "reviewedVersion": "3.0.2",
+      "ledgerKind": "provider",
+      "evidence": "Packages/swift-ai-subquadratic/Porting/upstream-tests.json",
+      "reviewStatus": "reviewed",
+      "archiveIntegrity": "sha512-IsAbylVj1tXPxwIEHOXxG7mMH7KTiCRFr/RVLHZYMgDuDAb11Oaadh5vjtYhxa2AfEZh/3qA7PNvWxPSm8JG2w==",
+      "sourceRef": "npm:@ai-sdk/subquadratic@3.0.2",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "testRefRelationship": "matching-release",
+      "contractFamilies": [
+        "DecisionModelV4",
+        "LanguageModelV4",
+        "ProviderV4"
+      ],
+      "contractReview": "Reviewed the published Subquadratic chat and decision contracts, capability descriptions and exact-release scenarios."
+    }
+  ],
+  "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
+  "canonicalInputs": [
+    {
+      "canonicalPath": ".github/workflows/package-check.yml",
+      "sha256": "7ff448e130f7aed96c38accdf828b6d993997ebc5317358347e9a70a649e67ca"
+    },
+    {
+      "canonicalPath": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Package.swift",
+      "sha256": "1aca2875b2430f9a2c84480c8547af4d2644c11292c8fc907a4a20a9c0ba3dc5"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Porting/map.json",
+      "sha256": "2ef3892e2ac675b3fe8f8c59685fdc7d2a37c04e2bac59954745ceaaf1a92555"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/README.md",
+      "sha256": "5d79e65a133c1434b5a136ac3c89fdb3a7b9c7eeaeea4991ef7bb22dc8c567fe"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticChatModel.swift",
+      "sha256": "6f2e45ed9eb8dc14a8dfb35685b873cdefa4a957f52636f1da7f775f0e218b22"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticDecisionModel.swift",
+      "sha256": "75e26a6bb833e89ec27a307ebe94d764d6d19e0bb2c12e148f469664f56c6ba1"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticModelCapabilities.swift",
+      "sha256": "9db2668b1b755ee33fe75eb4306aa76510a57646e2ab0b9f5f8b890894bda0f8"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticProvider.swift",
+      "sha256": "02da86d36f92b134adc3853998937e5717dae3b176f42e777d94d1594f92fadd"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-encrypted-reasoning-stream.txt",
+      "sha256": "147c89463be32dfc2308dff836fe9665c5979608985c456e407346730ef07c70"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-encrypted-reasoning.json",
+      "sha256": "ffbc53e6d3d2d49927e27486376f746cae53b050c7418130fae22695cf567f1f"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-stream.txt",
+      "sha256": "2de0d21e000839ea3e4a3884cfb6812348ff2929efff64a302f60628a69075c4"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/chat-completion.json",
+      "sha256": "b0c5f99830b7c90173cecc787d9abc38275fd28f8633cf91dcbd21849c86effa"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/decisions-image.json",
+      "sha256": "a7a9855c9fe1a666bede848f262ac633dfcc4b47d504f533f07e2489e1dc6b5b"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/decisions.json",
+      "sha256": "814e45a53c4847ba9918d3457f9ea3d6f66473ed0325170d721159ee62d805ab"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticChatUpstreamTests.swift",
+      "sha256": "29ef0b142fb2c80cec7b1c68cc2f330136e9c881620b9bdfa1ad7ba263754aec"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticDecisionUpstreamTests.swift",
+      "sha256": "6f204168e790d32da12d0d43dadaa6e3ee2ef80240ca7e4c21098c67c0a4e2a5"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticProviderUpstreamTests.swift",
+      "sha256": "b3bc72f54bb72e115be4f1afd08c54637238a6929af7d30b022ce4e0802120b8"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticTestSupport.swift",
+      "sha256": "3538077b78858eaee2ed1fec18337bf95624000eefbb20fe0f631317b1c9f205"
+    }
+  ]
+}
