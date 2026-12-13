@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0
+## 1.0.1
 
-- Port initial Chat Completions and native System One Decision V4 with release fixtures, factory and catalog entries. Upstream evidence reviewed against @ai-sdk/subquadratic 3.0.2.
-  Compatibility: Initial standalone public package with native provider, typed Decision V4 and model capability lookup.
+- Refresh the @ai-sdk/subquadratic request identity to 3.0.7.
+  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.

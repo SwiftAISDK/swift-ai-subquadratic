@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-subquadratic",
-  "version": "1.0.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.0.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -21,29 +21,29 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Port initial Chat Completions and native System One Decision V4 with release fixtures, factory and catalog entries. Upstream evidence reviewed against @ai-sdk/subquadratic 3.0.2.",
-      "compatibility": "Initial standalone public package with native provider, typed Decision V4 and model capability lookup."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/subquadratic request identity to 3.0.7.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-subquadratic",
   "upstream": [
     {
       "name": "@ai-sdk/subquadratic",
-      "reviewedVersion": "3.0.2",
+      "reviewedVersion": "3.0.7",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-subquadratic/Porting/upstream-tests.json",
+      "evidence": "Packages/swift-ai-subquadratic/Porting/upstream-tests.json; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-IsAbylVj1tXPxwIEHOXxG7mMH7KTiCRFr/RVLHZYMgDuDAb11Oaadh5vjtYhxa2AfEZh/3qA7PNvWxPSm8JG2w==",
-      "sourceRef": "npm:@ai-sdk/subquadratic@3.0.2",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-AH7cdz1B4Xlqe3L3nhaVYXRJb+qryTr7X+o+nfl8USSRwVW6ku7r0waFpl4y9VrzNe/V/k5Lnz0QHQ1YdsUqwQ==",
+      "sourceRef": "npm:@ai-sdk/subquadratic@3.0.7",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published Subquadratic chat and decision contracts, capability descriptions and exact-release scenarios."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/subquadratic request identity to 3.0.7."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -82,7 +82,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticProvider.swift",
-      "sha256": "02da86d36f92b134adc3853998937e5717dae3b176f42e777d94d1594f92fadd"
+      "sha256": "bab3d79f5ab3357ff587ee40152685e95f9a9a84b0a8abe1f3fca32b426c7158"
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-encrypted-reasoning-stream.txt",
@@ -118,7 +118,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticProviderUpstreamTests.swift",
-      "sha256": "b3bc72f54bb72e115be4f1afd08c54637238a6929af7d30b022ce4e0802120b8"
+      "sha256": "f2682b5445388e4f9db0ee479e731a94d60a3175fe7800923dcc852c3b26fa77"
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticTestSupport.swift",
