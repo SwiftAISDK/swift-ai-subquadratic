@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-subquadratic",
-  "version": "1.0.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.0.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     },
     {
       "package": "swift-ai-openai-compatible",
-      "from": "1.4.0"
+      "from": "1.5.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/subquadratic request identity to 3.0.7.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Preserve decision usage and multimodal token counts.",
+      "compatibility": "Read usage in Subquadratic provider metadata. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-subquadratic",
   "upstream": [
     {
       "name": "@ai-sdk/subquadratic",
-      "reviewedVersion": "3.0.7",
+      "reviewedVersion": "3.0.15",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-subquadratic/Porting/upstream-tests.json; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
-      "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-AH7cdz1B4Xlqe3L3nhaVYXRJb+qryTr7X+o+nfl8USSRwVW6ku7r0waFpl4y9VrzNe/V/k5Lnz0QHQ1YdsUqwQ==",
-      "sourceRef": "npm:@ai-sdk/subquadratic@3.0.7",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "evidence": "Packages/swift-ai-subquadratic/Porting/map.json and the package test suite. Matching-release comparison for 3.0.7 to 3.0.15.",
+      "reviewStatus": "imported-reviewed-with-gaps",
+      "archiveIntegrity": "sha512-fzRPb0kC3fAgp+mrAwFt/gWtVgeB7une8Pfvb4Lp52qYADHsnpN5YKNuaksibqw7JNbdlHeIYYuguusac6rTsg==",
+      "sourceRef": "npm:@ai-sdk/subquadratic@3.0.15",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/subquadratic request identity to 3.0.7."
+      "contractReview": "Preserve decision usage including multimodal token counts in provider metadata."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticDecisionModel.swift",
-      "sha256": "75e26a6bb833e89ec27a307ebe94d764d6d19e0bb2c12e148f469664f56c6ba1"
+      "sha256": "7ec0588db139281c8ded55e557a0ff392100fbcd3e6a123506f646021605e897"
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticModelCapabilities.swift",
@@ -82,7 +82,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Sources/SwiftAISubquadratic/SubquadraticProvider.swift",
-      "sha256": "bab3d79f5ab3357ff587ee40152685e95f9a9a84b0a8abe1f3fca32b426c7158"
+      "sha256": "49afde3031e7776b161e5167103b9502b9cf5b7d69f57bb5a2e7c83edb97033d"
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/chat-completion-encrypted-reasoning-stream.txt",
@@ -102,7 +102,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/decisions-image.json",
-      "sha256": "a7a9855c9fe1a666bede848f262ac633dfcc4b47d504f533f07e2489e1dc6b5b"
+      "sha256": "b3bf8540e2d1e528cfe93d39d773581833a0681bbfe38e642ac12cb1e49e37a0"
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/Fixtures/decisions.json",
@@ -114,11 +114,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticDecisionUpstreamTests.swift",
-      "sha256": "6f204168e790d32da12d0d43dadaa6e3ee2ef80240ca7e4c21098c67c0a4e2a5"
+      "sha256": "c89eb8d184e7fee4d5d28f993ff1f93c82480756e00926eeec8dd29d262c99b9"
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticProviderUpstreamTests.swift",
-      "sha256": "f2682b5445388e4f9db0ee479e731a94d60a3175fe7800923dcc852c3b26fa77"
+      "sha256": "8e1263fb9b42ac37366697d5b248bc8caaa34fde1ffa7541564829cc4f23fbbe"
     },
     {
       "canonicalPath": "Packages/swift-ai-subquadratic/Tests/SwiftAISubquadraticTests/SubquadraticTestSupport.swift",

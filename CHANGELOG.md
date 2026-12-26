@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.1
+## 1.0.2
 
-- Refresh the @ai-sdk/subquadratic request identity to 3.0.7.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Preserve decision usage and multimodal token counts.
+  Compatibility: Read usage in Subquadratic provider metadata. Requires SwiftAI core 2.0.0.
